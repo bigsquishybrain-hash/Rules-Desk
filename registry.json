@@ -104,9 +104,10 @@
   "id": "tww",
   "name": "Third World War",
   "short": "TWW",
-  "status": "building",
+  "status": "live",
   "era": "Cold War operational",
-  "blurb": "Being built now. Series rules plus each front's rules."
+  "blurb": "Battle for Germany, Southern Front, Arctic Front, Persian Gulf and the Combined Game: turn tracker, combat and air calculators, rules, Playbook, Ask.",
+  "url": "https://bigsquishybrain-hash.github.io/Third-World-War-Rules-Assistant/"
  },
  {
   "id": "trl",
