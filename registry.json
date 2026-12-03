@@ -113,6 +113,16 @@
   "url": "https://bigsquishybrain-hash.github.io/Third-World-War-Rules-Assistant/"
  },
  {
+  "id": "aa",
+  "name": "Air & Armor",
+  "short": "A&A",
+  "status": "live",
+  "era": "Cold War grand tactical",
+  "blurb": "V Corps and Würzburg (Living Rules Nov 2026): turn, Activation Cycle and operation-cycle tracker from the shared Sequences Cards, fire combat calculator, chart snips, Rules Library, Ask.",
+  "modules": 2,
+  "url": "https://bigsquishybrain-hash.github.io/Air-and-Armor-Rules-Assistant/"
+ },
+ {
   "id": "trl",
   "name": "Thin Red Line: 1985 / C3 Series",
   "short": "TRL",
