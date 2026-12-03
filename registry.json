@@ -123,6 +123,17 @@
   "url": "https://bigsquishybrain-hash.github.io/Air-and-Armor-Rules-Assistant/"
  },
  {
+  "id": "pzmbt",
+  "name": "Panzer & MBT",
+  "short": "PZ/MBT",
+  "status": "live",
+  "era": "WWII & modern tactical armor",
+  "blurb": "Panzer (Consolidated Rules May 2025, Charts Feb 2026, Solitaire) and MBT (Basic 2017, Advanced 2nd Ed 2024) in one desk: system switch, Basic/Advanced/Optional/Solitaire filters, sequence of play, AP hit roller, chart snips, data card keys, Rules Library, Ask.",
+  "modules": 2,
+  "chunks": 1052,
+  "url": "https://bigsquishybrain-hash.github.io/Panzer-MBT/"
+ },
+ {
   "id": "trl",
   "name": "Thin Red Line: 1985 / C3 Series",
   "short": "TRL",
