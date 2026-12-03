@@ -123,6 +123,16 @@
   "url": "https://bigsquishybrain-hash.github.io/Air-and-Armor-Rules-Assistant/"
  },
  {
+  "id": "aakorea",
+  "name": "Air & Armor: Korea (Playtest)",
+  "short": "A&A Korea",
+  "status": "live",
+  "era": "Cold War grand tactical",
+  "blurb": "Private playtest desk. Login required.",
+  "modules": 1,
+  "url": "https://aa-korea-desk.pages.dev/"
+ },
+ {
   "id": "pzmbt",
   "name": "Panzer & MBT",
   "short": "PZ/MBT",
