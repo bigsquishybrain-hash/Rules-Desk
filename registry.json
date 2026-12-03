@@ -63,6 +63,17 @@
   "url": "https://bigsquishybrain-hash.github.io/GCACW-Rules-Assistant/"
  },
  {
+  "id": "lob",
+  "name": "Line of Battle",
+  "short": "LoB",
+  "status": "live",
+  "era": "ACW regimental",
+  "blurb": "Series Rules v3.0 plus None but Heroes, Last Chance for Victory, To Take Washington and No Turning Back: turn tracker, Fire/Closing Roll/Opening Volley, Charge & Morale, Command and Fluke calculators, rules with errata, Ask.",
+  "modules": 4,
+  "chunks": 568,
+  "url": "https://bigsquishybrain-hash.github.io/Line-of-Battle/"
+ },
+ {
   "id": "gboh",
   "name": "Great Battles of History",
   "short": "GBoH",
@@ -91,14 +102,6 @@
   "url": "https://bigsquishybrain-hash.github.io/Red-Strike-Rules-Assistant/",
   "modules": 1,
   "chunks": 422
- },
- {
-  "id": "ironsky",
-  "name": "Iron Sky / Northern Strike",
-  "short": "IS",
-  "status": "planned",
-  "era": "Cold War gone hot",
-  "blurb": "Other games on the Red Strike system."
  },
  {
   "id": "tww",
