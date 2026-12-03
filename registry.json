@@ -1,0 +1,122 @@
+[
+ {
+  "id": "asl",
+  "name": "Advanced Squad Leader",
+  "short": "ASL",
+  "status": "live",
+  "era": "WWII tactical",
+  "blurb": "Turn Phases tracker, IFT, morale, CC and ordnance engines, Rules Library, Ask. Pick from 23 HASL and Chapter Z modules.",
+  "modules": 23,
+  "chunks": 4648,
+  "url": "https://bigsquishybrain-hash.github.io/ASL-Rules-Assistant/"
+ },
+ {
+  "id": "ocs",
+  "name": "Operational Combat Series",
+  "short": "OCS",
+  "status": "live",
+  "era": "WWII operational",
+  "blurb": "Turn Phases tracker (both player turns), combat odds/Surprise, supply, fuel, stacking and Breakout calculators, Rules Library, Ask. Series v4.3 plus 18 games, EATG to Luzon.",
+  "modules": 18,
+  "chunks": 3232,
+  "url": "https://bigsquishybrain-hash.github.io/OCS-Rules-Assistant/"
+ },
+ {
+  "id": "scs",
+  "name": "Standard Combat Series",
+  "short": "SCS",
+  "status": "planned",
+  "era": "Operational",
+  "blurb": "Series rules plus each game's exclusive rules."
+ },
+ {
+  "id": "bcs",
+  "name": "Battalion Combat Series",
+  "short": "BCS",
+  "status": "live",
+  "era": "WWII battalion",
+  "blurb": "Turn and Activation tracker, SNAFU/Combat/Engagement/Barrage calculators, Rules Library, Ask. Pick from 9 games, LB to Danger Forward.",
+  "modules": 9,
+  "chunks": 962,
+  "url": "https://bigsquishybrain-hash.github.io/BCS-Rules-Assistant/"
+ },
+ {
+  "id": "gts",
+  "name": "Grand Tactical Series",
+  "short": "GTS",
+  "status": "live",
+  "era": "WWII grand tactical",
+  "blurb": "Turn Phases tracker with chit-draw log, Fire combat/CRT, TQ and Bravery, Command & Dispatch calculators, Rules Library, Ask. Series v2.0c plus 8 games, TDC to Utah Beach.",
+  "modules": 8,
+  "chunks": 1503,
+  "url": "https://bigsquishybrain-hash.github.io/GTS-Rules-Assistant/"
+ },
+ {
+  "id": "gcacw",
+  "name": "Great Campaigns of the American Civil War",
+  "short": "GCACW",
+  "status": "live",
+  "era": "ACW operational",
+  "blurb": "Turn Phases tracker with action log, Combat Chart with ratio/artillery/flank modifiers, march, extended march, assault and cavalry retreat calculators, Rules Library, Ask. Standard rules v1.6 plus 12 games, AGA to Long Roads to Antietam.",
+  "modules": 12,
+  "chunks": 1244,
+  "url": "https://bigsquishybrain-hash.github.io/GCACW-Rules-Assistant/"
+ },
+ {
+  "id": "gboh",
+  "name": "Great Battles of History",
+  "short": "GBoH",
+  "status": "planned",
+  "era": "Ancients",
+  "blurb": "Series rules plus Alexander and other volumes."
+ },
+ {
+  "id": "nextwar",
+  "name": "Next War",
+  "short": "NW",
+  "status": "live",
+  "era": "Modern operational",
+  "blurb": "Standard / Advanced switch (Advanced rules, SOP and charts greyed out until ticked), Turn Phases tracker from the Standard and Advanced SOP cards, Rules Library, chart snips in a floating zoomable window, Ask. Taiwan 2e series rules plus Taiwan 2e, Korea 2e, India-Pakistan, Vietnam, Poland 2e, Iran and Supplements #1-#4.",
+  "modules": 6,
+  "chunks": 2354,
+  "url": "https://bigsquishybrain-hash.github.io/Next-War-Rules-Assistant/"
+ },
+ {
+  "id": "redstrike",
+  "name": "Red Strike",
+  "short": "RS",
+  "status": "live",
+  "era": "Cold War gone hot",
+  "blurb": "Standard / Advanced checkboxes plus section 30 optional rule toggles, Game Turn tracker, ground combat odds/CRT, air & naval combat track, SF/recon/airmobile missions, June 2024 living rules, Scenario Book, March 2024 errata, 54 chart snips in a floating viewer, Ask.",
+  "url": "https://bigsquishybrain-hash.github.io/Red-Strike-Rules-Assistant/",
+  "modules": 1,
+  "chunks": 422
+ },
+ {
+  "id": "ironsky",
+  "name": "Iron Sky / Northern Strike",
+  "short": "IS",
+  "status": "planned",
+  "era": "Cold War gone hot",
+  "blurb": "Other games on the Red Strike system."
+ },
+ {
+  "id": "tww",
+  "name": "Third World War",
+  "short": "TWW",
+  "status": "building",
+  "era": "Cold War operational",
+  "blurb": "Being built now. Series rules plus each front's rules."
+ },
+ {
+  "id": "trl",
+  "name": "Thin Red Line: 1985 / C3 Series",
+  "short": "TRL",
+  "status": "live",
+  "era": "Modern / Cold War gone hot",
+  "blurb": "One assistant, two rulesets: flip between 1985 (UAIS v48, d20) and C3 (In a Dark Wood v32, d10). Turn Phases tracker, Ground Combat, Fatigue, EW, Combat Support, Disengagement, Bombardment, AA, Interdiction, Air Points calculators, Rules Library, Ask. 1985: UAIS, DNL, Sacred Oil. C3: IADW, TDOW, LT60M.",
+  "modules": 6,
+  "chunks": 1225,
+  "url": "https://bigsquishybrain-hash.github.io/TRL-1985_C3-System/"
+ }
+]
