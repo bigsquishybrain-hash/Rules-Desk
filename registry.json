@@ -169,9 +169,10 @@
     "id": "lnb",
     "name": "Library of Napoleonic Battles",
     "short": "LNB",
-    "status": "building",
+    "status": "live",
     "era": "Napoleonic grand tactical",
-    "blurb": "OSG's Library of Napoleonic Battles: series rules, game-specific rules, charts in a floating viewer, Rules Library, Ask.",
-    "url": "https://bigsquishybrain-hash.github.io/The-Library-of-Napoleonic-Battles-Rules-Assistant/"
+    "blurb": "OSG's Library of Napoleonic Battles: 13 games, NW to Quad, with their update sheets. Game and battle picker, day/night turn tracker, CRT, Shock, Charge and Bombardment calculators, charts in a floating viewer, Study Folder scans, Rules Library, Ask.",
+    "url": "https://bigsquishybrain-hash.github.io/The-Library-of-Napoleonic-Battles-Rules-Assistant/",
+    "modules": 13
   }
 ]
