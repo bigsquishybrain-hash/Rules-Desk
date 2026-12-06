@@ -164,5 +164,14 @@
     "modules": 6,
     "chunks": 1225,
     "url": "https://bigsquishybrain-hash.github.io/TRL-1985_C3-System/"
+  },
+  {
+    "id": "lnb",
+    "name": "Library of Napoleonic Battles",
+    "short": "LNB",
+    "status": "building",
+    "era": "Napoleonic grand tactical",
+    "blurb": "OSG's Library of Napoleonic Battles: series rules, game-specific rules, charts in a floating viewer, Rules Library, Ask.",
+    "url": "https://bigsquishybrain-hash.github.io/The-Library-of-Napoleonic-Battles-Rules-Assistant/"
   }
 ]
