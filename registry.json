@@ -25,9 +25,12 @@
   "id": "scs",
   "name": "Standard Combat Series",
   "short": "SCS",
-  "status": "planned",
+  "status": "live",
   "era": "Operational",
-  "blurb": "Series rules plus each game's exclusive rules."
+  "blurb": "Series rules v18 plus 20 games: exclusive rules, errata, notes and every scenario, with optional rules in a dropdown.",
+  "url": "https://bigsquishybrain-hash.github.io/SCS-Rules-Assistant/",
+  "modules": 20,
+  "chunks": 1447
  },
  {
   "id": "bcs",
