@@ -27,10 +27,10 @@
   "short": "SCS",
   "status": "live",
   "era": "Operational",
-  "blurb": "Series rules v18 plus 20 games: exclusive rules, errata, notes and every scenario, with optional rules in a dropdown.",
+  "blurb": "Series rules v18 plus 19 games: exclusive rules, errata, notes and every scenario, with optional rules in a dropdown.",
   "url": "https://bigsquishybrain-hash.github.io/SCS-Rules-Assistant/",
-  "modules": 20,
-  "chunks": 1447
+  "modules": 19,
+  "chunks": 1421
  },
  {
   "id": "bcs",
