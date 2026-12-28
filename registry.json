@@ -187,5 +187,14 @@
   "blurb": "Compass Games' Enemy Action series: switch between Ardennes and Kharkov, then Two Player or either solo game. Day-by-day calendar, daily sequence with date-tagged steps, combat chit draw / ratio / hits / solo Hold Check helper, scenarios, official addenda pinned to the rules, charts in a floating viewer, Ask.",
   "url": "https://bigsquishybrain-hash.github.io/Enemy-Action-Ardennes/",
   "modules": 2
+ },
+ {
+  "id": "li",
+  "name": "Legions Imperialis",
+  "short": "LI",
+  "status": "live",
+  "era": "Horus Heresy, epic-scale miniatures",
+  "blurb": "Game-day desk: a button for each phase with the full steps, your army list from the Army Builder with stats and losses, shooting, combat, objective and morale calculators, 27 missions with setup maps, score sheet, Ask.",
+  "url": "https://legion-imperialis-army-builder.bigsquishybrain.workers.dev/desk"
  }
 ]
