@@ -187,14 +187,5 @@
   "blurb": "Compass Games' Enemy Action series: switch between Ardennes and Kharkov, then Two Player or either solo game. Day-by-day calendar, daily sequence with date-tagged steps, combat chit draw / ratio / hits / solo Hold Check helper, scenarios, official addenda pinned to the rules, charts in a floating viewer, Ask.",
   "url": "https://bigsquishybrain-hash.github.io/Enemy-Action-Ardennes/",
   "modules": 2
- },
- {
-  "id": "starsdust",
-  "name": "Stars and Dust",
-  "short": "S&D",
-  "status": "live",
-  "era": "Sci-fi RPG",
-  "blurb": "Private RPG console: AI GM, AI-run heroes for the seats nobody fills, character sheets, token maker, maps, ship and ground combat, rules. Owner's Claude login required.",
-  "url": "https://claude.ai/artifact/EHGPVkjdLrPaGyfMzGFN8Z"
  }
 ]
