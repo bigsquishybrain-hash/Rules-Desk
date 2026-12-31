@@ -70,9 +70,9 @@
   "short": "GCACW",
   "status": "live",
   "era": "ACW operational",
-  "blurb": "Turn Phases tracker with action log, Combat Chart with ratio/artillery/flank modifiers, march, extended march, assault and cavalry retreat calculators, Rules Library, Ask. Standard rules v1.6 plus 12 games, AGA to Long Roads to Antietam.",
-  "modules": 12,
-  "chunks": 1244,
+  "blurb": "Turn Phases tracker with action log, Combat Chart with ratio/artillery/flank modifiers, march, extended march, assault and cavalry retreat calculators, Rules Library, Ask. Standard rules v1.6 plus 13 games, AGA to Long Roads to Antietam and Long Roads to Gettysburg.",
+  "modules": 13,
+  "chunks": 1388,
   "url": "https://bigsquishybrain-hash.github.io/GCACW-Rules-Assistant/"
  },
  {
