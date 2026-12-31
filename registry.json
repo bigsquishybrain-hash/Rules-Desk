@@ -8,7 +8,17 @@
   "blurb": "Turn Phases tracker, IFT, morale, CC and ordnance engines, Rules Library, Ask. Pick from 23 HASL and Chapter Z modules.",
   "modules": 23,
   "chunks": 4648,
-  "url": "https://bigsquishybrain-hash.github.io/ASL-Rules-Assistant/"
+  "url": "https://bigsquishybrain-hash.github.io/ASL-Rules-Assistant/",
+  "extras": [
+   {
+    "label": "Solo Rules Desk (PBS / SASL-AG)",
+    "url": "https://bigsquishybrain-hash.github.io/ASL-Rules-Assistant/solo/"
+   },
+   {
+    "label": "Solo Opfor Desk",
+    "url": "https://bigsquishybrain-hash.github.io/ASL-Rules-Assistant/solo-opfor/"
+   }
+  ]
  },
  {
   "id": "ocs",
@@ -132,7 +142,7 @@
   "short": "A&A",
   "status": "live",
   "era": "Cold War grand tactical",
-  "blurb": "V Corps and Würzburg (Living Rules Nov 2026): turn, Activation Cycle and operation-cycle tracker from the shared Sequences Cards, fire combat calculator, chart snips, Rules Library, Ask.",
+  "blurb": "V Corps and W\u00fcrzburg (Living Rules Nov 2026): turn, Activation Cycle and operation-cycle tracker from the shared Sequences Cards, fire combat calculator, chart snips, Rules Library, Ask.",
   "modules": 2,
   "url": "https://bigsquishybrain-hash.github.io/Air-and-Armor-Rules-Assistant/"
  },

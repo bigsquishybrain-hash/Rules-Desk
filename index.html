@@ -40,6 +40,10 @@ h1,h2{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;line-he
 .spine .nm{font-weight:600}
 .spine .era{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 .spine .st{margin-top:auto;font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:6px}
+.mainlink{text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:6px;flex:1}
+.extras{display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid var(--line);padding-top:8px}
+.extras a{font-size:14px;color:inherit;border:1px solid var(--line);border-radius:99px;padding:5px 12px;text-decoration:none;background:var(--well)}
+.extras a:hover{border-color:var(--acc)}
 .spine.planned,.spine.building{opacity:.75}
 .spine.planned b{color:var(--muted)}
 .tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);background:var(--well);white-space:nowrap}
@@ -67,6 +71,7 @@ function card(s){
     : s.status === "building" ? "<span class='tag bl'>Being built</span>" : "<span class='tag'>Not built yet</span>";
   var inner = "<b>" + esc(s.short) + "</b><span class='nm'>" + esc(s.name) + "</span>" + (s.era ? "<span class='era'>" + esc(s.era) + "</span>" : "") +
     "<span class='muted small'>" + esc(s.blurb) + "</span><span class='st'>" + tags + "</span>";
+  if(live && s.extras && s.extras.length) return "<div class='spine live'><a class='mainlink' href='" + esc(s.url) + "'>" + inner + "</a><span class='extras'>" + s.extras.filter(function(x){ return /^https:\/\//.test(x.url || ""); }).map(function(x){ return "<a href='" + esc(x.url) + "'>" + esc(x.label) + "</a>"; }).join("") + "</span></div>";
   return live ? "<a class='spine live' href='" + esc(s.url) + "'>" + inner + "</a>" : "<div class='spine " + (s.status === "building" ? "building" : "planned") + "'>" + inner + "</div>";
 }
 function render(){
